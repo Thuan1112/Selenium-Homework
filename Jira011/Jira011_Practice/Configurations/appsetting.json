@@ -1,0 +1,11 @@
+{
+  "Browser": "chrome",
+  "WebDriver": {
+    "WaitTimeout": "10"
+  },
+  "ScreenshotPath": "TestResults/Screenshots",
+  "TestURLs": {
+    "StudentForm": "https://demoqa.com/automation-practice-form",
+    "BookStore": "https://demoqa.com/books"
+  }
+}

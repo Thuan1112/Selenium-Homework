@@ -1,0 +1,46 @@
+{
+    "ReplaceBook_Success": {
+        "title": "Git Pocket Guide",
+        "oldIsbn": "9781449325862",
+        "newIsbn": "9781449331818",
+        "userId": "db8771b6-01b0-4496-8ffc-2255d63d1254",
+        "username": "Salmon1705@",
+        "password": "Salmon1705@"
+    },
+    "ReplaceBook_NotFound_Old": {
+        "oldIsbn": "-1",
+        "newIsbn": "9781449331818",
+        "userId": "db8771b6-01b0-4496-8ffc-2255d63d1254",
+        "username": "Salmon1705@",
+        "password": "Salmon1705@"
+    },
+    "ReplaceBook_NotFound_New": {
+        "oldIsbn": "9781449325862",
+        "newIsbn": "-1",
+        "userId": "db8771b6-01b0-4496-8ffc-2255d63d1254",
+        "username": "Salmon1705@",
+        "password": "Salmon1705@"
+    },
+    "ReplaceBook_NotFoundUser": {
+        "oldIsbn": "9781449325862",
+        "newIsbn": "9781449331818",
+        "userId": "db8771b6-01b0-4496-8ffc-2255d63d1254",
+        "username": "Salmon1705@",
+        "password": "Salmon1705@"
+    },
+    "ReplaceBook_WrongUser": {
+        "oldIsbn": "9781449325862",
+        "newIsbn": "9781449331818",
+        "userId": "91b1fffe-8633-4be8-a037-d83ba9e1b221",
+        "username": "Salmon1705@",
+        "password": "Salmon1705@"
+    },
+    "ReplaceBook_NoAuthentication": {
+        "title": "Git Pocket Guide",
+        "oldIsbn": "9781449325862",
+        "newIsbn": "9781449331818",
+        "userId": "db8771b6-01b0-4496-8ffc-2255d63d1254",
+        "username": "",
+        "password": ""
+    }
+}

@@ -1,0 +1,10 @@
+{
+  "application": {
+    "apibaseurl": "https://gorest.co.in",
+    "timeout.webdriver.wait.seconds": 10,
+    "hostname": "Hostname",
+    "Environment": "Test",
+    "Browser": "Chrome",
+    "ScreenshotPath": "/TestResult/Screenshots"
+  }
+}

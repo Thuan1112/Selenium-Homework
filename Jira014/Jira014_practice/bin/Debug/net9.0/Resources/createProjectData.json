@@ -1,0 +1,22 @@
+{
+  "createProjectData": [
+    {
+      "projectName": "TMS Automation Tool",
+      "projectType": "ODC",
+      "projectStatus": "Pending",
+      "startDate": "06-Jan-2020",
+      "endDate": "07-Dec-2024",
+      "sizeDays": "60",
+      "location": "Offshore Vietnam Ho Chi Minh city",
+      "projectManager": "Duc Le (20)",
+      "deliveryManager": "Manh Le (25)",
+      "engagementManager": "Manh Le (25)",
+      "shortDescription": "Automate TMS internal processes",
+      "longDescription": "Project focused on automating the internal management process of TMS system.",
+      "technologies": "Selenium, C#, NUnit, ExtentReport",
+      "clientName": "Harvey Nash",
+      "clientIndustry": "Technology",
+      "clientDescription": "Global technology outsourcing company"
+    }
+  ]
+}

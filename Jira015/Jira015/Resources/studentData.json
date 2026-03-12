@@ -1,0 +1,26 @@
+{
+  "AllFields": [
+    {
+      "FirstName": "John",
+      "LastName": "Doe",
+      "Email": "john.doe@example.com",
+      "Gender": "Male",
+      "Mobile": "0987654321",
+      "Subject": "Maths",
+      "Hobby": "Reading",
+      "Address": "123 Sample Street",
+      "DateOfBirth": "01 Jan 2000",
+      "PicturePath": "Resources/1.jpg",
+      "State": "NCR",
+      "City": "Delhi"
+    }
+  ],
+  "RequiredFields": [
+    {
+      "FirstName": "Jane",
+      "LastName": "Smith",
+      "Gender": "Male",
+      "Mobile": "0912345678"
+    }
+  ]
+}

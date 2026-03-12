@@ -1,0 +1,10 @@
+{
+  "Browser": "chrome",
+  "TestURL": "http://192.168.237.15:3000",
+  "WebDriver": {
+    "WaitTimeout": 30
+  },
+  "Screenshot": {
+    "Folder": "TestResults/Screenshots"
+  }
+}

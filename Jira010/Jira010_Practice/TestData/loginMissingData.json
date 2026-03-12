@@ -1,0 +1,19 @@
+{
+  "loginInvalidData": [
+    {
+      "Username": "Admin2",
+      "Password": "",
+      "ExpectedResult": "This is a required field."
+    },
+    {
+      "Username": "",
+      "Password": "Fxu1tw^E",
+      "ExpectedResult": "This is a required field."
+    },
+    {
+      "Username": "",
+      "Password": "",
+      "ExpectedResult": "This is a required field."
+    }
+  ]
+}

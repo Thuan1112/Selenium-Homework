@@ -1,0 +1,12 @@
+{
+  "correct_account": {
+    "username": "SalmonAuto_d0f202",
+    "password": "Auto@123",
+    "userId": "6697048a-9a23-46ac-a103-5ba91259f451"
+  },
+  "wrong_account": {
+    "username": "Salmon17051!",
+    "password": "Salmon1705!",
+    "userId": "91b1fffe-8633-4be8-a037-d83ba9e1b221"
+  }
+}

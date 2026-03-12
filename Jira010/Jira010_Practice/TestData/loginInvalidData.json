@@ -1,0 +1,9 @@
+{
+  "loginInvalidData": [
+    {
+      "Username": "Admin1",
+      "Password": "Fxu1tw^E",
+      "ExpectedResult": "The Username or password you entered is incorrect"
+    }
+  ]
+}

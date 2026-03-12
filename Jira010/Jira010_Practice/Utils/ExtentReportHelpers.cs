@@ -1,0 +1,92 @@
+using AventStack.ExtentReports;
+using AventStack.ExtentReports.Reporter;
+using Jira010_Practice.Core;
+using NUnit.Framework.Interfaces;
+
+namespace Jira010_Practice.Utils
+{
+    public class ExtentReportHelpers
+    {
+        private static ExtentReports _extentManager;
+        [ThreadStatic]
+        private static ExtentTest _extentTest;
+        [ThreadStatic]
+        private static ExtentTest _node;
+
+        public static void InitializeReport(string reportPath)
+        {
+            ExtentSparkReporter htmlReporter = new ExtentSparkReporter(reportPath);
+            _extentManager = new ExtentReports();
+            _extentManager.AttachReporter(htmlReporter);
+            _extentManager.AddSystemInfo("Environment", "Staging");
+            _extentManager.AddSystemInfo("Browser", ConfigurationUtils.GetConfigurationByKey("Browser"));
+        }
+
+        public static void CreateTest(string testName)
+        {
+            
+                _extentTest = _extentManager.CreateTest(testName, testName);
+            
+        }
+
+        public static void CreateNode(string nodeName)
+        {
+            
+                _node = _extentTest.CreateNode(nodeName);
+            
+        }
+
+        public static void LogTestStep(string stepName)
+        {
+            
+                _node.Info(stepName);
+            
+        }
+
+        public static void CreateTestResult(TestStatus status, string stacktrace, string testName)
+        {
+            Status logStatus;
+            switch (status)
+            {
+                case TestStatus.Failed:
+                    logStatus = Status.Fail;
+                    if (BrowserFactory.GetWebDriver() != null)
+                    {
+                        var mediaEntity = DriverUtil.CaptureScreenShotAndAttachToExtendReport(BrowserFactory.GetWebDriver(), testName);
+                        {
+                            _node.Fail("#Test Name: " + testName + " #Status: " + logStatus + stacktrace, mediaEntity);
+                        
+                        }
+                    }
+                    else
+                    {
+                        _node.Fail("#Test Name: " + testName + " #Status: " + logStatus + stacktrace);
+                    }
+                    break;
+                case TestStatus.Passed:
+                    logStatus = Status.Pass;
+                    _node.Pass($"===> Test Name: {testName} - #Status: {logStatus}");
+                    break;
+                case TestStatus.Inconclusive:
+                    logStatus = Status.Warning;
+                    _node.Warning($"===> Test Name: {testName} - #Status: {logStatus}");
+                    break;
+                case TestStatus.Skipped:
+                    logStatus = Status.Skip;
+                    _node.Skip($"===> Test Name: {testName} - #Status: {logStatus}");
+                    break;
+                default:
+                    logStatus = Status.Pass;
+                    _node.Info($"===> Test Name: {testName} - #Status: {logStatus}");
+                    break;
+                    
+                    
+            }
+        }
+
+        public static void Flush()
+        {
+            _extentManager.Flush();
+        }
+    }
+}

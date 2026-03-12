@@ -1,0 +1,38 @@
+{
+  "AddBook_Success": {
+    "title": "Git Pocket Guide",
+    "isbns": ["9781449325862"],
+    "userId": "db8771b6-01b0-4496-8ffc-2255d63d1254",
+    "username": "Salmon1705@",
+    "password": "Salmon1705@"
+  },
+  "AddBook_NotFound":{
+    "title": "",
+    "isbns": ["-1"],
+    "userId": "db8771b6-01b0-4496-8ffc-2255d63d1254",
+    "username": "Salmon1705@",
+    "password": "Salmon1705@"
+  },
+  "AddBook_NotFoundUser":{
+    "title": "",
+    "isbns": ["9781449325862"],
+    "userId": "-1",
+    "username": "Salmon1705@",
+    "password": "Salmon1705@"
+  },
+  "AddBook_WrongUser":{
+    "title": "",
+    "isbns": ["9781449325862"],
+    "userId": "91b1fffe-8633-4be8-a037-d83ba9e1b221",
+    "username": "Salmon1705@",
+    "password": "Salmon1705@"
+  },
+  "AddBook_NoAuthentication":{
+    "title": "",
+    "isbns": ["9781449325862"],
+    "userId": "db8771b6-01b0-4496-8ffc-2255d63d1254",
+    "username": "",
+    "password": ""
+  }
+  
+}
